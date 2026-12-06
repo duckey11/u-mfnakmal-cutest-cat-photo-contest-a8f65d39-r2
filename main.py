@@ -289,6 +289,9 @@ def draw_kitten(cv):
     cv.line(hx, hy + 185, hx, hy + 225, FUR_SHADOW, 5)
     cv.line(hx, hy + 225, hx - 55, hy + 255, FUR_SHADOW, 5)
     cv.line(hx, hy + 225, hx + 55, hy + 255, FUR_SHADOW, 5)
+    # blush
+    cv.ellipse(hx - 250, hy + 180, 55, 32, PINK, 0.55)
+    cv.ellipse(hx + 250, hy + 180, 55, 32, PINK, 0.55)
     # whiskers
     for side in (-1, 1):
         for dy, ang in ((110, -8), (150, 0), (190, 8)):
